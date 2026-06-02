@@ -1,0 +1,15 @@
+node_modules
+dist
+.vite
+.git
+.env
+.env.*
+coverage
+npm-debug.lognode_modules
+dist
+.vite
+.git
+.env
+.env.*
+coverage
+npm-debug.log
